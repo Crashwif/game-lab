@@ -242,6 +242,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Sizer Box Squeeze](games/sizer-box-squeeze) | Cram that swollen duffel into the metal bin before the gate agent notices — travel, airport drama, luggage panic | Playable |
 | [Streak Stalker](games/streak-stalker) | Keep your daily language streak alive before the green owl kicks your door in — duolingo, brainrot, mobilegames | Playable |
 | [Incognito Cleaner](games/incognito-cleaner) | Scrub your suspicious cache before the corporate IT crawler flags you — workplace, corporate, tech | Playable |
+| [Friday Prod Push](games/friday-prod-push) | Merge straight into production five minutes before the weekend begins — dev humor, tech culture, coding drama | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio

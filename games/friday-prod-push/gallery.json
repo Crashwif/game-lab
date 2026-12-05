@@ -1,0 +1,21 @@
+{
+  "name": "Friday Prod Push",
+  "hook": "Merge straight into production five minutes before the weekend begins",
+  "tagline": "Race the clock as continuous integration pipelines run green against terrifying unverified code changes. Cash out to shut your laptop lid, silence alerts, and stroll into the weekend untouched. Crash and the database cluster melts down, triggering twenty emergency on-call pages to your phone.",
+  "tags": [
+    "Dev Humor",
+    "Tech Culture",
+    "Coding Drama"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#FridayProdPush",
+    "#DevOps",
+    "#FridayDeploy"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

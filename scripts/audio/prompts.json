@@ -1401,6 +1401,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Incognito Cleaner. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "friday-prod-push": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Friday Prod Push. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }
