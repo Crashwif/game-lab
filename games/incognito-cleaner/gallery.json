@@ -1,0 +1,21 @@
+{
+  "name": "Incognito Cleaner",
+  "hook": "Scrub your suspicious cache before the corporate IT crawler flags you",
+  "tagline": "A sweaty remote worker desperately mashes keyboard shortcuts as IT scan drones descend through the ceiling tiles. Cashing out slams the laptop shut and swaps you to a spreadsheet just as security walks past. Crashing triggers a full-volume audit broadcast on the office speakers.",
+  "tags": [
+    "Workplace",
+    "Corporate",
+    "Tech"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#IncognitoCleaner",
+    "#WorkFromHome",
+    "#ITAudit"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
