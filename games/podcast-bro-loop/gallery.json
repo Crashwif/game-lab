@@ -1,0 +1,21 @@
+{
+  "name": "Podcast Bro Loop",
+  "hook": "Stack synergistic buzzwords into high-end studio mics before the audio feedback loops blow up",
+  "tagline": "Two hosts in black t-shirts lean intensely into boom-arm microphones while nodding vigorously and repeating 'that's insane' to empty air. Cashing out lets you drop the mic, pack your fleece vest into a tote bag, and exit into the real world. Crashing spikes the audio feedback loop into an ear-splitting howl as both hosts dissolve into hallucinated tech buzzword soup.",
+  "tags": [
+    "Podcasts",
+    "Tech",
+    "Comedy"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#PodcastBroLoop",
+    "#TechBro",
+    "#FounderGrind"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
