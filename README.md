@@ -246,6 +246,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Podcast Bro Loop](games/podcast-bro-loop) | Stack synergistic buzzwords into high-end studio mics before the audio feedback loops blow up — podcasts, tech, comedy | Playable |
 | [Dry Scoop Rush](games/dry-scoop-rush) | Dry-scoop pure pre-workout powder before your heart rate hits supersonic — gymtok, preworkout, fitnessmeme | Playable |
 | [Demo God Curse](games/demo-god-curse) | Pray the live AI keynote demo does not leak the whole payroll — techsatire, aikeynote, startup | Playable |
+| [Reply All Panic](games/reply-all-panic) | Unsubscribe before the entire global company inbox melts down — corporate, workplace, email | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio

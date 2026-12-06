@@ -1421,6 +1421,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Demo God Curse. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "reply-all-panic": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Reply All Panic. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }

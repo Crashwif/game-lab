@@ -1,0 +1,21 @@
+{
+  "name": "Reply All Panic",
+  "hook": "Unsubscribe before the entire global company inbox melts down",
+  "tagline": "Watch the corporate email thread spiral as tens of thousands of frantic employees hit Reply All begging to be removed. Cash out to yank your ethernet cable and blame an IT glitch. Stick around too long and IT initiates an emergency domain purge.",
+  "tags": [
+    "Corporate",
+    "Workplace",
+    "Email"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#ReplyAllPanic",
+    "#ReplyAll",
+    "#CorporateLife"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
