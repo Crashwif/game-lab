@@ -1,0 +1,21 @@
+{
+  "name": "Dry Scoop Rush",
+  "hook": "Dry-scoop pure pre-workout powder before your heart rate hits supersonic",
+  "tagline": "Watch the powder stack higher as your gym rat protagonist downs raw caffeine dust with twitching eyes and zero water. Cash out to chug cold electrolyte water and flex victoriously in the locker room mirror. If you crash, an uncontrollable powder cough erupts across the gym floor in a choking chalk cloud.",
+  "tags": [
+    "GymTok",
+    "PreWorkout",
+    "FitnessMeme"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#DryScoopRush",
+    "#GymTok",
+    "#DryScoop"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
