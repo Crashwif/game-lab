@@ -1426,6 +1426,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Reply All Panic. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "iced-latte-run": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Iced Latte Run. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }

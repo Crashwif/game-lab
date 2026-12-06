@@ -1,0 +1,21 @@
+{
+  "name": "Iced Latte Run",
+  "hook": "Eight cardboard cup trays versus one wobbly sidewalk subway vent",
+  "tagline": "Carry an unstable tower of customized espresso beverages across city sidewalks without spilling a drop. Cash out to set the cup carrier safely onto the reception desk. Crash and a gust of subway steam tips every single double-shot drink onto white sneakers.",
+  "tags": [
+    "Slapstick",
+    "Coffee",
+    "InternLife"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#IcedLatteRun",
+    "#CoffeeRun",
+    "#InternStruggles"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

@@ -247,6 +247,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Dry Scoop Rush](games/dry-scoop-rush) | Dry-scoop pure pre-workout powder before your heart rate hits supersonic — gymtok, preworkout, fitnessmeme | Playable |
 | [Demo God Curse](games/demo-god-curse) | Pray the live AI keynote demo does not leak the whole payroll — techsatire, aikeynote, startup | Playable |
 | [Reply All Panic](games/reply-all-panic) | Unsubscribe before the entire global company inbox melts down — corporate, workplace, email | Playable |
+| [Iced Latte Run](games/iced-latte-run) | Eight cardboard cup trays versus one wobbly sidewalk subway vent — slapstick, coffee, internlife | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
