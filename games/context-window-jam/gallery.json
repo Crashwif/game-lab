@@ -1,0 +1,21 @@
+{
+  "name": "Context Window Jam",
+  "hook": "Stack automated tokens before your autonomous coder bankrupts your account",
+  "tagline": "Your recursive coding assistant spins into an infinite loop refactoring simple hello world scripts as the multiplier rises. Cashing out triggers a rapid terminal shutdown with preserved server credits. Crashing unleashes a catastrophic red billing alert with fifty thousand pending API calls.",
+  "tags": [
+    "Coding",
+    "AI",
+    "DevLife"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#ContextWindowJam",
+    "#VibeCoding",
+    "#DevOps"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

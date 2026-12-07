@@ -1446,6 +1446,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Smart Fridge Glitch. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "context-window-jam": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Context Window Jam. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }
