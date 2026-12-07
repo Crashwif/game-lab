@@ -248,6 +248,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Demo God Curse](games/demo-god-curse) | Pray the live AI keynote demo does not leak the whole payroll — techsatire, aikeynote, startup | Playable |
 | [Reply All Panic](games/reply-all-panic) | Unsubscribe before the entire global company inbox melts down — corporate, workplace, email | Playable |
 | [Iced Latte Run](games/iced-latte-run) | Eight cardboard cup trays versus one wobbly sidewalk subway vent — slapstick, coffee, internlife | Playable |
+| [Micro Nap Heist](games/micro-nap-heist) | Sleep under your cubicle desk without getting busted by HR — workplace, cubicle, officehumor | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio

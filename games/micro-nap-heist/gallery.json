@@ -1,0 +1,21 @@
+{
+  "name": "Micro Nap Heist",
+  "hook": "Sleep under your cubicle desk without getting busted by HR",
+  "tagline": "As the multiplier rises, your coat dummy fools passing managers while you snore deeper into dreamland. Cash out to slide back into your swivel chair looking intensely productive. Crash and the VP drops a heavy binder right onto your hiding spot.",
+  "tags": [
+    "Workplace",
+    "Cubicle",
+    "OfficeHumor"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#MicroNapHeist",
+    "#OfficeLife",
+    "#QuietQuitting"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
