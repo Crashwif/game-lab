@@ -1,0 +1,21 @@
+{
+  "name": "Agent Infinite Loop",
+  "hook": "Ride runaway autonomous agent token spikes before your cloud card melts",
+  "tagline": "Watch the AI coder hallucinate nested microservices while token billing meters whirl at mach speed. Cashing out yanks the server cord and saves your credit limit. Crashing triggers an emergency text from the cloud CFO while the agent deploys a calculator app.",
+  "tags": [
+    "AI",
+    "Cloud",
+    "Coding"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#AgentInfiniteLoop",
+    "#AIAgents",
+    "#DevOps"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
