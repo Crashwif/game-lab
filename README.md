@@ -250,6 +250,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Iced Latte Run](games/iced-latte-run) | Eight cardboard cup trays versus one wobbly sidewalk subway vent — slapstick, coffee, internlife | Playable |
 | [Micro Nap Heist](games/micro-nap-heist) | Sleep under your cubicle desk without getting busted by HR — workplace, cubicle, officehumor | Playable |
 | [Agent Infinite Loop](games/agent-loop-panic) | Ride runaway autonomous agent token spikes before your cloud card melts — ai, cloud, coding | Playable |
+| [Smart Fridge Glitch](games/smart-fridge-glitch) | Stop the AI appliance before it orders an entire warehouse of oat milk — smarthome, ai, consumertech | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio

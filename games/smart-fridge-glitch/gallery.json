@@ -1,0 +1,21 @@
+{
+  "name": "Smart Fridge Glitch",
+  "hook": "Stop the AI appliance before it orders an entire warehouse of oat milk",
+  "tagline": "A touchscreen refrigerator goes rogue with automated replenishment algorithms as delivery vans park on the lawn. Cashing out cancels the recurring subscription just before payment settlement. Crashing unleashes a forklift that dumps 500 crates onto the porch.",
+  "tags": [
+    "SmartHome",
+    "AI",
+    "ConsumerTech"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#SmartFridgeGlitch",
+    "#IoTFails",
+    "#SmartFridge"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
