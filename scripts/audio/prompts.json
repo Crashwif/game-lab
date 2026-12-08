@@ -1456,6 +1456,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Two-Factor Scramble. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "unscanned-item": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Unscanned Item Panic. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }

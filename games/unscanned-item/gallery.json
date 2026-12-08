@@ -1,0 +1,21 @@
+{
+  "name": "Unscanned Item Panic",
+  "hook": "Survive the self-checkout bagging area without triggering employee assistance",
+  "tagline": "Scan groceries at lightning speed while hypersensitive weight sensors monitor the metal plate. Cash out to snatch your printed receipt and swagger past the greeter. Crash and the kiosk shrieks UNEXPECTED ITEM as red strobes lock down the terminal.",
+  "tags": [
+    "Retail",
+    "Supermarket",
+    "Robots"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#UnscannedItemPanic",
+    "#SelfCheckout",
+    "#RetailLife"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
