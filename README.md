@@ -255,6 +255,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Two-Factor Scramble](games/two-factor-scramble) | Beating the thirty-second authenticator pie timer before the code expires — devops, cybersecurity, relatable | Playable |
 | [Unscanned Item Panic](games/unscanned-item) | Survive the self-checkout bagging area without triggering employee assistance — retail, supermarket, robots | Playable |
 | [Produce Code Panic](games/produce-code-panic) | Key in the four digit produce code before the scale declares you a criminal — shopping, arcade, everyday | Playable |
+| [Receipt Gauntlet](games/receipt-checker-dash) | Sneaking past the receipt checker with 48 loose items piled on a flatbed — wholesalehustle, cartaudit, retailchaos | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio

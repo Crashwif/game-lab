@@ -1,0 +1,21 @@
+{
+  "name": "Receipt Gauntlet",
+  "hook": "Sneaking past the receipt checker with 48 loose items piled on a flatbed",
+  "tagline": "Trundle your overloaded cargo toward the exit sliding doors while yellow-vested inspectors scan for unbagged paper towels. Cash out to show a hastily scrawled highlighter smiley and breeze safely into the parking lot. Crash and your receipt barcode smudges, locking the security turnstile in instant shame.",
+  "tags": [
+    "WholesaleHustle",
+    "CartAudit",
+    "RetailChaos"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#ReceiptGauntlet",
+    "#CostcoLife",
+    "#WholesaleClub"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
