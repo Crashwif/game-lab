@@ -1,0 +1,21 @@
+{
+  "name": "Two-Factor Scramble",
+  "hook": "Beating the thirty-second authenticator pie timer before the code expires",
+  "tagline": "A sweaty IT admin switches between authenticator apps and corporate login fields as the circular countdown dial shrinks to red. Cashing out hits the Enter key with 0.1 seconds left and triggers a glowing green Approved banner. Crashing misses the cutoff by a millisecond, triggering a red lockout screen and 24-hour IT ticket.",
+  "tags": [
+    "DevOps",
+    "Cybersecurity",
+    "Relatable"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#TwoFactorScramble",
+    "#2FA",
+    "#WorkplaceStruggles"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
