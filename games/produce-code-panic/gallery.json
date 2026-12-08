@@ -1,0 +1,21 @@
+{
+  "name": "Produce Code Panic",
+  "hook": "Key in the four digit produce code before the scale declares you a criminal",
+  "tagline": "Type frantically on the touchscreen keypad as organic loose produce threatens to trigger the bagging area scale. Cash out to print the receipt and walk past security like an honest citizen. Crash and the red beacon flashes overhead as store speakers announce assistance required.",
+  "tags": [
+    "Shopping",
+    "Arcade",
+    "Everyday"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#ProduceCodePanic",
+    "#SelfCheckout",
+    "#UnexpectedItem"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

@@ -1461,6 +1461,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Unscanned Item Panic. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "produce-code-panic": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Produce Code Panic. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }

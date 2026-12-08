@@ -254,6 +254,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Context Window Jam](games/context-window-jam) | Stack automated tokens before your autonomous coder bankrupts your account — coding, ai, devlife | Playable |
 | [Two-Factor Scramble](games/two-factor-scramble) | Beating the thirty-second authenticator pie timer before the code expires — devops, cybersecurity, relatable | Playable |
 | [Unscanned Item Panic](games/unscanned-item) | Survive the self-checkout bagging area without triggering employee assistance — retail, supermarket, robots | Playable |
+| [Produce Code Panic](games/produce-code-panic) | Key in the four digit produce code before the scale declares you a criminal — shopping, arcade, everyday | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
