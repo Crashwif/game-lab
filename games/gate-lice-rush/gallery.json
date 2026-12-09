@@ -1,0 +1,21 @@
+{
+  "name": "Gate Lice Rush",
+  "hook": "Shuffle past First Class before the boarding gate scanner rejects you",
+  "tagline": "Waddle through terminal priority lanes clutching overstuffed roller bags as gate scanners hum with tension. Cash out to slip past the velvet rope into seat 3B with complimentary pretzels. Crash and the red scanner alarm blares, sending you straight to middle seat Group 9 near the lavatory.",
+  "tags": [
+    "Travel",
+    "Airports",
+    "Comedy"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#GateLiceRush",
+    "#GateLice",
+    "#AviationHumor"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

@@ -256,6 +256,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Unscanned Item Panic](games/unscanned-item) | Survive the self-checkout bagging area without triggering employee assistance — retail, supermarket, robots | Playable |
 | [Produce Code Panic](games/produce-code-panic) | Key in the four digit produce code before the scale declares you a criminal — shopping, arcade, everyday | Playable |
 | [Receipt Gauntlet](games/receipt-checker-dash) | Sneaking past the receipt checker with 48 loose items piled on a flatbed — wholesalehustle, cartaudit, retailchaos | Playable |
+| [Gate Lice Rush](games/gate-lice-rush) | Shuffle past First Class before the boarding gate scanner rejects you — travel, airports, comedy | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
