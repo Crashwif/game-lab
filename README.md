@@ -259,6 +259,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Gate Lice Rush](games/gate-lice-rush) | Shuffle past First Class before the boarding gate scanner rejects you — travel, airports, comedy | Playable |
 | [Carry-On Cram](games/carry-on-cram) | Stuff the swollen duffel into the overhead before flight attendants notice — airlines, travel, awkward | Playable |
 | [Parallel Park Panic](games/parallel-park-panic) | Wiggle into the tightest downtown street parking spot before the traffic riot starts — driving, city life, relatable | Playable |
+| [Card Decline Shuffle](games/card-decline-shuffle) | Tap six expired cards at the register before the line behind you mutters — relatable, awkward, shopping | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio

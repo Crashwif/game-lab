@@ -1,0 +1,21 @@
+{
+  "name": "Card Decline Shuffle",
+  "hook": "Tap six expired cards at the register before the line behind you mutters",
+  "tagline": "Sweat pours down a customer's neck at the register terminal as card after card flashes a red decline tone while the queue builds. Cashing out scores an approved green light and a folded receipt slip. Crashing sounds the screeching terminal buzzer as everyone in line sighs in unison.",
+  "tags": [
+    "Relatable",
+    "Awkward",
+    "Shopping"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#CardDeclineShuffle",
+    "#DeclinedCard",
+    "#RetailHumor"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
