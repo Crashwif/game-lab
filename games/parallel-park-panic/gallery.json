@@ -1,0 +1,21 @@
+{
+  "name": "Parallel Park Panic",
+  "hook": "Wiggle into the tightest downtown street parking spot before the traffic riot starts",
+  "tagline": "Back into an impossibly small curb spot as a dozen angry delivery trucks and yellow cabs lay on their horns right on your bumper. Cash out to slot in cleanly with one smooth turn and throw up the apologetic thank-you wave. Crash and curb-check your front alloy wheels with an agonizing screech.",
+  "tags": [
+    "Driving",
+    "City Life",
+    "Relatable"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#ParallelParkPanic",
+    "#ParallelParking",
+    "#CityDriving"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

@@ -258,6 +258,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Receipt Gauntlet](games/receipt-checker-dash) | Sneaking past the receipt checker with 48 loose items piled on a flatbed — wholesalehustle, cartaudit, retailchaos | Playable |
 | [Gate Lice Rush](games/gate-lice-rush) | Shuffle past First Class before the boarding gate scanner rejects you — travel, airports, comedy | Playable |
 | [Carry-On Cram](games/carry-on-cram) | Stuff the swollen duffel into the overhead before flight attendants notice — airlines, travel, awkward | Playable |
+| [Parallel Park Panic](games/parallel-park-panic) | Wiggle into the tightest downtown street parking spot before the traffic riot starts — driving, city life, relatable | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
