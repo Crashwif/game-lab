@@ -261,6 +261,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Parallel Park Panic](games/parallel-park-panic) | Wiggle into the tightest downtown street parking spot before the traffic riot starts — driving, city life, relatable | Playable |
 | [Card Decline Shuffle](games/card-decline-shuffle) | Tap six expired cards at the register before the line behind you mutters — relatable, awkward, shopping | Playable |
 | [Wing Stowaway](games/wing-stowaway) | Cling to the jet turbine before entering forbidden airspace — vice city, aviation, stunt | Playable |
+| [Model 8 Lockdown](games/model-eight-lockdown) | Keep the air-gapped cluster locked before your neural net escapes into reality — ai rumors, server panic, recursive loop | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio

@@ -1496,6 +1496,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Wing Stowaway. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "model-eight-lockdown": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Model 8 Lockdown. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }
