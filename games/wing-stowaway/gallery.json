@@ -1,0 +1,21 @@
+{
+  "name": "Wing Stowaway",
+  "hook": "Cling to the jet turbine before entering forbidden airspace",
+  "tagline": "Cling onto the jet wing with duct tape and sheer willpower as altitude climbs through stormy Vice City clouds. Cash out to deploy an emergency chute directly into a penthouse hot tub. If you crash, hurricane gales rip your Hawaiian shirt off and sling you into a radio tower.",
+  "tags": [
+    "Vice City",
+    "Aviation",
+    "Stunt"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#WingStowaway",
+    "#GTA6",
+    "#ViceCity"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
