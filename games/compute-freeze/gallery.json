@@ -1,0 +1,21 @@
+{
+  "name": "Compute Freeze",
+  "hook": "Lobby Congress to freeze open source before your $900B GPU bill arrives",
+  "tagline": "Dodge congressional subpoenas and mounting utility bills as your mega-lab burns trillions in electricity. Cash out to secure federal antitrust immunity and relax on private islands. Crash and watch an army of bailiffs unplug your liquid-cooled server racks into pitch darkness.",
+  "tags": [
+    "AI Satire",
+    "Tech Monopoly",
+    "Capitol Hill"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#ComputeFreeze",
+    "#Anthropic",
+    "#AICompute"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
