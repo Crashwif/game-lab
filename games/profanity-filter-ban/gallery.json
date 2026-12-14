@@ -1,0 +1,21 @@
+{
+  "name": "Profanity Filter Ban",
+  "hook": "Speedrun Chapter 2 before the moderation bot auto-nukes your console",
+  "tagline": "A frantic gamer grinds through open-world campaign cutscenes as robotic moderation censors buzz closer and closer. Cash out to slip into offline LAN mode with your pristine gamertag intact. Crash and automated safety bots slap an unappealable permaban sticker across your screen.",
+  "tags": [
+    "Gaming",
+    "Xbox",
+    "Banned"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#ProfanityFilterBan",
+    "#GTA6",
+    "#XboxBan"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
