@@ -1,0 +1,21 @@
+{
+  "name": "Treasury Infinite",
+  "hook": "Issue digital notes, stack orange coins, repeat forever",
+  "tagline": "Follow a laser-eyed boardroom executive shoveling digital bonds into a hyper-charged treasury engine. Cash out to lock in billions in corporate reserves before market close. Crash when the convertible debt ticker loops endlessly and overheats the trading floor.",
+  "tags": [
+    "DegenMarket",
+    "Crypto",
+    "Treasury"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#TreasuryInfinite",
+    "#Saylor",
+    "#BitcoinTreasury"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

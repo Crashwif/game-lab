@@ -265,6 +265,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Compute Freeze](games/compute-freeze) | Lobby Congress to freeze open source before your $900B GPU bill arrives — ai satire, tech monopoly, capitol hill | Playable |
 | [Meta Outage Rush](games/meta-outage-rush) | Keep your offline social sanity intact before every server stack melts — server crash, tech satire, social media | Playable |
 | [Profanity Filter Ban](games/profanity-filter-ban) | Speedrun Chapter 2 before the moderation bot auto-nukes your console — gaming, xbox, banned | Playable |
+| [Treasury Infinite](games/saylor-convert) | Issue digital notes, stack orange coins, repeat forever — degenmarket, crypto, treasury | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
