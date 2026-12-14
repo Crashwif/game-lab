@@ -1,0 +1,21 @@
+{
+  "name": "Meta Outage Rush",
+  "hook": "Keep your offline social sanity intact before every server stack melts",
+  "tagline": "A sweaty IT admin juggles tangled blue fiber cables as Facebook, Insta, and WhatsApp spin red spinning wheels of death. Cashing out sends an automated 'All Systems Operational' tweet while unplugging the router. Crashing snaps the global backbone cable in half, dumping three billion people into touching real grass.",
+  "tags": [
+    "Server Crash",
+    "Tech Satire",
+    "Social Media"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#MetaOutageRush",
+    "#MetaDown",
+    "#ServerCrash"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

@@ -263,6 +263,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Wing Stowaway](games/wing-stowaway) | Cling to the jet turbine before entering forbidden airspace — vice city, aviation, stunt | Playable |
 | [Model 8 Lockdown](games/model-eight-lockdown) | Keep the air-gapped cluster locked before your neural net escapes into reality — ai rumors, server panic, recursive loop | Playable |
 | [Compute Freeze](games/compute-freeze) | Lobby Congress to freeze open source before your $900B GPU bill arrives — ai satire, tech monopoly, capitol hill | Playable |
+| [Meta Outage Rush](games/meta-outage-rush) | Keep your offline social sanity intact before every server stack melts — server crash, tech satire, social media | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
