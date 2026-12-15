@@ -267,6 +267,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Profanity Filter Ban](games/profanity-filter-ban) | Speedrun Chapter 2 before the moderation bot auto-nukes your console — gaming, xbox, banned | Playable |
 | [Treasury Infinite](games/saylor-convert) | Issue digital notes, stack orange coins, repeat forever — degenmarket, crypto, treasury | Playable |
 | [Seven Pints Run](games/seven-pints-run) | Skip the shopping mall queues and stack frosty lagers at the pub counter — workplace satire, pub culture, holiday rush | Playable |
+| [Romance Rampage](games/romance-rampage) | Hold hands through five-star police chases to prove love conquers crime — gta6, gaming, satire | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
