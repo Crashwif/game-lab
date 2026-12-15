@@ -1,0 +1,21 @@
+{
+  "name": "ASL Stream Hype",
+  "hook": "Keep up with the turbo interpreter before hand cramps blow the live stream",
+  "tagline": "The multiplier climbs as the on-screen interpreter signs callouts at blistering hypersonic speeds. Cash out to nail the clean clutch play and raid chat with hype emotes. Crash and the interpreter pulls a dual-wrist tendon cramp on camera.",
+  "tags": [
+    "Streaming",
+    "Gaming",
+    "Twitch"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#ASLStreamHype",
+    "#DeafGamers",
+    "#TwitchClips"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
