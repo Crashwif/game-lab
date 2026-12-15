@@ -1,0 +1,21 @@
+{
+  "name": "Peer Review Panic",
+  "hook": "Photoshop scientific graphs before the AI peer review bot revokes your Nobel",
+  "tagline": "A desperate tenure-track professor frantically duplicates microscope slides and clones Western blots as an AI scanner analyzes the manuscript. Cashing out submits the paper to a predatory journal and secures lifetime grant funding. Crashing prompts a red RETRACTED rubber stamp across the screen as security drags the professor out of the symposium.",
+  "tags": [
+    "Academic Satire",
+    "AI Audit",
+    "Science Drama"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#PeerReviewPanic",
+    "#PeerReview",
+    "#AcademicTwitter"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

@@ -268,6 +268,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Treasury Infinite](games/saylor-convert) | Issue digital notes, stack orange coins, repeat forever — degenmarket, crypto, treasury | Playable |
 | [Seven Pints Run](games/seven-pints-run) | Skip the shopping mall queues and stack frosty lagers at the pub counter — workplace satire, pub culture, holiday rush | Playable |
 | [Romance Rampage](games/romance-rampage) | Hold hands through five-star police chases to prove love conquers crime — gta6, gaming, satire | Playable |
+| [Peer Review Panic](games/peer-review-panic) | Photoshop scientific graphs before the AI peer review bot revokes your Nobel — academic satire, ai audit, science drama | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
