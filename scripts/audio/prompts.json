@@ -1521,6 +1521,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Treasury Infinite. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "seven-pints-run": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Seven Pints Run. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }

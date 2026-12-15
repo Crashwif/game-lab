@@ -266,6 +266,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Meta Outage Rush](games/meta-outage-rush) | Keep your offline social sanity intact before every server stack melts — server crash, tech satire, social media | Playable |
 | [Profanity Filter Ban](games/profanity-filter-ban) | Speedrun Chapter 2 before the moderation bot auto-nukes your console — gaming, xbox, banned | Playable |
 | [Treasury Infinite](games/saylor-convert) | Issue digital notes, stack orange coins, repeat forever — degenmarket, crypto, treasury | Playable |
+| [Seven Pints Run](games/seven-pints-run) | Skip the shopping mall queues and stack frosty lagers at the pub counter — workplace satire, pub culture, holiday rush | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
