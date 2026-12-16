@@ -1,0 +1,21 @@
+{
+  "name": "Buddy Reboot Run",
+  "hook": "Pitch the ultimate buddy cop reboot before studio execs axe the budget",
+  "tagline": "Two mismatched action stars escalate their improvised audition stunts on an explosive studio backlot. Cash out in time to sign a multi-picture contract with full back-end points. Stay too long and an over-budget stunt prop detonates the entire soundstage into cancellation.",
+  "tags": [
+    "Action",
+    "Hollywood",
+    "Satire"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#BuddyRebootRun",
+    "#RushHour",
+    "#HollywoodSatire"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
