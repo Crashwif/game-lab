@@ -1,0 +1,21 @@
+{
+  "name": "Basement Nest Run",
+  "hook": "Dodge chore charts and parental rent demands from your childhood beanbag",
+  "tagline": "Crank the multiplier as your basement battlestation fills with laundry piles, pizza boxes, and free Wi-Fi perks. Cash out to slip into the guest bathroom undetected with your leftovers. Crash and mom kicks the door open waving a rental lease and vacuum cleaner.",
+  "tags": [
+    "BoomerangKids",
+    "BasementLife",
+    "Adulting"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#BasementNestRun",
+    "#Economy2025",
+    "#CostOfLiving"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
