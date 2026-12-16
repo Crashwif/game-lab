@@ -1,0 +1,21 @@
+{
+  "name": "Shred Recon Run",
+  "hook": "Reassemble shredded executive receipts before compliance barges in",
+  "tagline": "A pile of cross-cut paper confetti hovers under a laser scanner as Astra pieces together confidential invoices piece by piece. Cashing out snatches the reconstructed smoking-gun memo and slips out the fire exit. Crashing triggers a paper jam and an audit siren that shreds the entire desk into confetti.",
+  "tags": [
+    "AI Stunts",
+    "Corporate Satire",
+    "OpenAI"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#ShredReconRun",
+    "#GPT6",
+    "#OpenAI"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
