@@ -1551,6 +1551,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Buddy Reboot Run. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "vendor-finance-loop": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Vendor Finance Loop. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }

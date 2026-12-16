@@ -1,0 +1,21 @@
+{
+  "name": "Vendor Finance Loop",
+  "hook": "Lend them billions so they can buy your silicon",
+  "tagline": "Watch Jensen hand suitcases of fresh cash to Larry Ellison, who immediately feeds them back into GPU vending machines. Cash out early to pocket your artificial revenue report before SEC auditors take notice. If you crash, the infinite credit loop shorts out into a hilarious audit implosion.",
+  "tags": [
+    "Nvidia",
+    "Oracle",
+    "TechSatire"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#VendorFinanceLoop",
+    "#Nvidia",
+    "#OracleFinance"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

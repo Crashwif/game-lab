@@ -272,6 +272,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [ASL Stream Hype](games/asl-stream-hype) | Keep up with the turbo interpreter before hand cramps blow the live stream — streaming, gaming, twitch | Playable |
 | [Shred Recon Run](games/shred-recon-run) | Reassemble shredded executive receipts before compliance barges in — ai stunts, corporate satire, openai | Playable |
 | [Buddy Reboot Run](games/buddy-reboot-run) | Pitch the ultimate buddy cop reboot before studio execs axe the budget — action, hollywood, satire | Playable |
+| [Vendor Finance Loop](games/vendor-finance-loop) | Lend them billions so they can buy your silicon — nvidia, oracle, techsatire | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
