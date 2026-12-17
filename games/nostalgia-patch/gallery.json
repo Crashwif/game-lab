@@ -1,0 +1,21 @@
+{
+  "name": "Nostalgia Patch",
+  "hook": "Downgrade every single modern shader until your lobby feels like 2020 again",
+  "tagline": "Strip away Ray Tracing, tactical sprinting, and modern updates as the lobby headcount skyrockets on a bootleg legacy build. Hit cash out to claim the nostalgic victory umbrella and log off before server admins notice. If it crashes, an official mandatory 90-gigabyte modern launcher update forces itself onto your hard drive.",
+  "tags": [
+    "Gaming Meme",
+    "Fortnite Nostalgia",
+    "Retro Downgrade"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#NostalgiaPatch",
+    "#FortniteReload",
+    "#RetracMod"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
