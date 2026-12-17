@@ -1,0 +1,21 @@
+{
+  "name": "Set Delay Heist",
+  "hook": "Hold up the entire movie shoot just to finish one more open-world mission",
+  "tagline": "A sweaty A-list actor clutches a glowing gamepad in his film trailer while furious directors bang on the door. Multipliers climb as crew overtime builds and production trailers start burning through studio cash. Cash out to nail the scene on take one, or crash when the producer cuts the generator wire.",
+  "tags": [
+    "Gaming",
+    "Hollywood",
+    "GTA6"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#SetDelayHeist",
+    "#GTA6",
+    "#TomHardy"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

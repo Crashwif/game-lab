@@ -1576,6 +1576,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Nostalgia Patch. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "set-delay-heist": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Set Delay Heist. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }
