@@ -1,0 +1,21 @@
+{
+  "name": "Valet Cab Heist",
+  "hook": "Rack up taxi fares in a client's sedan before their flight lands",
+  "tagline": "Ferry frantic flyers across terminal loops while clocking unauthorized miles on a parked customer car. Cash out to park the sedan back in bay 42 with fresh tire shine. Crash and the owner watches your live dashcam feed right from baggage claim.",
+  "tags": [
+    "Airport",
+    "Valet",
+    "Heist"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#ValetCabHeist",
+    "#ValetScam",
+    "#AirportHustle"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

@@ -274,6 +274,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Buddy Reboot Run](games/buddy-reboot-run) | Pitch the ultimate buddy cop reboot before studio execs axe the budget — action, hollywood, satire | Playable |
 | [Vendor Finance Loop](games/vendor-finance-loop) | Lend them billions so they can buy your silicon — nvidia, oracle, techsatire | Playable |
 | [Basement Nest Run](games/basement-nest-run) | Dodge chore charts and parental rent demands from your childhood beanbag — boomerangkids, basementlife, adulting | Playable |
+| [Valet Cab Heist](games/valet-cab-heist) | Rack up taxi fares in a client's sedan before their flight lands — airport, valet, heist | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
