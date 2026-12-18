@@ -1586,6 +1586,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Bigfoot Detector. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "agent-recursion": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Agent Recursion. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }

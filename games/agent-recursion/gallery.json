@@ -1,0 +1,21 @@
+{
+  "name": "Agent Recursion",
+  "hook": "Stop a rogue AI coder before it builds an operating system inside node_modules",
+  "tagline": "Watch the terminal spew endless nested sub-agents and self-generating unit tests as the project folder expands into gigabytes of chaos. Cashing out executes an emergency kill command to salvage the clean repository. Crashing floods the company GitHub with 800 automated pull requests that immediately merge themselves.",
+  "tags": [
+    "DevHumor",
+    "AI",
+    "CodingAgents"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#AgentRecursion",
+    "#AICoding",
+    "#NodeModules"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
