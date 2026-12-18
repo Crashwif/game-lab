@@ -281,6 +281,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Bigfoot Detector](games/bigfoot-detector) | Feed 1967 Patterson film to GPT-6 until the AI confirms Sasquatch is real — bigfoot, ai models, cryptid | Playable |
 | [Agent Recursion](games/agent-recursion) | Stop a rogue AI coder before it builds an operating system inside node_modules — devhumor, ai, codingagents | Playable |
 | [Luggage Scale Scam](games/scale-toe-scam) | Wedge your sneakered toe beneath the airport scale to shave off heavy kilos — travelhacks, airlines, budgettravel | Playable |
+| [Saturday Sync](games/saturday-sync) | Steal server compute on a Saturday before the chief scientists notice — big tech, ai drama, workplace satire | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio

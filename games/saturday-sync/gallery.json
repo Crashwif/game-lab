@@ -1,0 +1,21 @@
+{
+  "name": "Saturday Sync",
+  "hook": "Steal server compute on a Saturday before the chief scientists notice",
+  "tagline": "A rogue founder in rollerblades unplugs GPU racks while your multiplier surges through frantic corporate reorgs. Cashing out locks in your stolen tensor clusters in an offshore subsidiary before Monday standup. Crashing triggers the lead researchers rage-quitting to launch a rival unicorn funded by your own board.",
+  "tags": [
+    "Big Tech",
+    "AI Drama",
+    "Workplace Satire"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#SaturdaySync",
+    "#TechDrama",
+    "#ComputeWars"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
