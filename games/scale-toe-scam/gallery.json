@@ -1,0 +1,21 @@
+{
+  "name": "Luggage Scale Scam",
+  "hook": "Wedge your sneakered toe beneath the airport scale to shave off heavy kilos",
+  "tagline": "The digital LED weight counter ticks downward while the gate clerk peers suspiciously over their terminal monitor. Cashing out earns you a green heavy-tag waiver and sends your taped duffel down the belt. Crashing snaps your sneaker support, slamming the display needle deep into triple-digit penalty fees.",
+  "tags": [
+    "TravelHacks",
+    "Airlines",
+    "BudgetTravel"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#LuggageScaleScam",
+    "#AirportLife",
+    "#BaggageFees"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
