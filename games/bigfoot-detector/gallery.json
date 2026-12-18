@@ -1,0 +1,21 @@
+{
+  "name": "Bigfoot Detector",
+  "hook": "Feed 1967 Patterson film to GPT-6 until the AI confirms Sasquatch is real",
+  "tagline": "A glowing AI bounding box scans grainy 16mm woodland footage as the multiplier climbs and confidence meters spike into red zones. Cash out to publish peer-reviewed cryptid proof and collect research royalties. If you crash, the model zooms into frame 142 and reveals a zipper pull tab on a rental gorilla suit.",
+  "tags": [
+    "Bigfoot",
+    "AI Models",
+    "Cryptid"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#BigfootDetector",
+    "#BigfootAI",
+    "#GPT6"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

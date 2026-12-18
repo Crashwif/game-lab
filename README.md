@@ -278,6 +278,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Rare Sink Heist](games/rare-sink-heist) | Save your limited edition neon heatsink before RMA support tosses it in the bin — gaming, hardware, techfail | Playable |
 | [Nostalgia Patch](games/nostalgia-patch) | Downgrade every single modern shader until your lobby feels like 2020 again — gaming meme, fortnite nostalgia, retro downgrade | Playable |
 | [Set Delay Heist](games/set-delay-heist) | Hold up the entire movie shoot just to finish one more open-world mission — gaming, hollywood, gta6 | Playable |
+| [Bigfoot Detector](games/bigfoot-detector) | Feed 1967 Patterson film to GPT-6 until the AI confirms Sasquatch is real — bigfoot, ai models, cryptid | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
