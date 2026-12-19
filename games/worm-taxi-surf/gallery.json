@@ -1,0 +1,21 @@
+{
+  "name": "Worm Taxi Surf",
+  "hook": "Ride the Miami cab like a sacred desert titan through rush hour",
+  "tagline": "A robe-clad Florida maverick hooks twin maker hooks into a yellow cab roof rack as neon palm trees blur past. Cash out to do a cinematic tactical combat roll directly onto a VIP beach club daybed. Crash and the cab slams the emergency brakes, launching the rider headfirst into a mojito billboard.",
+  "tags": [
+    "FloridaMan",
+    "Dune",
+    "TaxiSurfing"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#WormTaxiSurf",
+    "#FloridaMan",
+    "#MiamiCab"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
