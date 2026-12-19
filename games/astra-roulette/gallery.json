@@ -1,0 +1,21 @@
+{
+  "name": "Astra Roulette",
+  "hook": "Predict every wheel spin before the pit boss pulls the plug",
+  "tagline": "An glowing AI terminal sits courtside at a high-roller Vegas roulette table predicting winning numbers with eerie accuracy. Cashing out grabs the casino chip rack and dives into a getaway limo. Crashing brings down casino security guards who tackle the server tower in slow motion.",
+  "tags": [
+    "Vegas",
+    "AI Glitch",
+    "Casino Satire"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#AstraRoulette",
+    "#GPT6",
+    "#VegasAI"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
