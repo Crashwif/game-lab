@@ -1,0 +1,21 @@
+{
+  "name": "Day One Brawl",
+  "hook": "Throw tiny haymakers before the umbilical cord even cools down",
+  "tagline": "Two newborn pint-sized critters wobble on jelly legs while throwing microscopic jabs in the incubator. As the multiplier climbs, they wind up haymakers, summon tiny ring corners, and trade flurry combos. Cash out to scoop your champ into a cozy flannel swaddle, or crash when mom sweeps both into timeout.",
+  "tags": [
+    "Animals",
+    "Brawl",
+    "CuteChaos"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#DayOneBrawl",
+    "#FightClubBabies",
+    "#ArcadeGame"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

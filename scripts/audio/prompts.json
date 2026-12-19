@@ -1606,6 +1606,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Worm Taxi Surf. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "day-one-brawl": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Day One Brawl. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }
