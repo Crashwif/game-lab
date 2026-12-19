@@ -284,6 +284,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Saturday Sync](games/saturday-sync) | Steal server compute on a Saturday before the chief scientists notice — big tech, ai drama, workplace satire | Playable |
 | [Worm Taxi Surf](games/worm-taxi-surf) | Ride the Miami cab like a sacred desert titan through rush hour — floridaman, dune, taxisurfing | Playable |
 | [Day One Brawl](games/day-one-brawl) | Throw tiny haymakers before the umbilical cord even cools down — animals, brawl, cutechaos | Playable |
+| [Wrong Window Panic](games/wrong-window-panic) | Close bizarre shopping tabs before the entire board meeting reads your cart — workplace panic, remote life, zoom fails | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
