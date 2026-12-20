@@ -1,0 +1,21 @@
+{
+  "name": "Vintage Pudding Bite",
+  "hook": "Dig fork-first into Grandma's fossilized 1974 Christmas pudding",
+  "tagline": "Watch four generations huddle nervously around a rock-solid, brandy-soaked vintage confection as digestive meters tick into overdrive. Cashing out spits the aged fruitcake into a napkin and grabs a glass of water. Crashing brings a volcanic case of antique food poisoning and porcelain destruction.",
+  "tags": [
+    "Pudding",
+    "FamilyDinner",
+    "StomachRoulette"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#VintagePuddingBite",
+    "#GrandmaPudding",
+    "#VintageBake"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

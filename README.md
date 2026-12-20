@@ -287,6 +287,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Wrong Window Panic](games/wrong-window-panic) | Close bizarre shopping tabs before the entire board meeting reads your cart — workplace panic, remote life, zoom fails | Playable |
 | [Astra Roulette](games/astra-roulette) | Predict every wheel spin before the pit boss pulls the plug — vegas, ai glitch, casino satire | Playable |
 | [Deep Clean Panic](games/deep-clean-panic) | Scrub through twenty years of streamer sediment before the spores awake — streamer, cleaning, hazmat | Playable |
+| [Vintage Pudding Bite](games/vintage-pudding-bite) | Dig fork-first into Grandma's fossilized 1974 Christmas pudding — pudding, familydinner, stomachroulette | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
