@@ -1631,6 +1631,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Vintage Pudding Bite. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "vtuber-chassis": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Neuro Mech Chassis. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }

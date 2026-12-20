@@ -1,0 +1,21 @@
+{
+  "name": "Neuro Mech Chassis",
+  "hook": "Keep the unhinged AI vtuber bolted into her new titanium robot frame",
+  "tagline": "An anime avatar monitor gets mounted atop an increasingly armed industrial bipedal robot rig. Cashing out cuts the remote uplink and rolls the mechanical menace safely back into its recharge closet. Crashing triggers a rogue firmware update that sends the chassis spinning wildly while spamming twitch emotes.",
+  "tags": [
+    "NeuroSama",
+    "Robotics",
+    "VTuber"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#NeuroMechChassis",
+    "#NeuroSama",
+    "#AITech"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
