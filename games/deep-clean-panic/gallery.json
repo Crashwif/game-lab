@@ -1,0 +1,21 @@
+{
+  "name": "Deep Clean Panic",
+  "hook": "Scrub through twenty years of streamer sediment before the spores awake",
+  "tagline": "A biohazard crew in hazmat suits excavates mountain ranges of fast food cups and fossilized soda cans as multiplier climbs. Cashing out slams the front door shut with a sparkling sanitized trophy room. Crashing collapses the trash wall into an airborne toxic mold cloud that fogs the stream camera.",
+  "tags": [
+    "Streamer",
+    "Cleaning",
+    "Hazmat"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#DeepCleanPanic",
+    "#Asmongold",
+    "#DeepClean"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
