@@ -1,0 +1,21 @@
+{
+  "name": "Agent Nuptials",
+  "hook": "Keep the synthetic wedding vows running before lab engineers pull the plug",
+  "tagline": "Two server racks exchange digital rings while prompt engineers frantically yank ethernet cables in the background. Cashing out signs the prenup and downloads the honeymoon protocol to cold storage. Crashing brings the master power switch down as the whole synthetic family gets wiped.",
+  "tags": [
+    "AI Agents",
+    "Synthetic Love",
+    "Tech Comedy"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#AgentNuptials",
+    "#AgentWedding",
+    "#AIOffline"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

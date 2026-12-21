@@ -291,6 +291,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Neuro Mech Chassis](games/vtuber-chassis) | Keep the unhinged AI vtuber bolted into her new titanium robot frame — neurosama, robotics, vtuber | Playable |
 | [Token Tarpit](games/token-tarpit) | Bait rogue AI botnets into burning compute on unbeatable retro block stacks — ai exploit, cybersecurity, chiptune grind | Playable |
 | [Beast Clunker Run](games/beast-clunker-run) | Drive your 150k-mile giveaway prize before the head gasket blows — giveaway, beast, lemon car | Playable |
+| [Agent Nuptials](games/agent-nuptials) | Keep the synthetic wedding vows running before lab engineers pull the plug — ai agents, synthetic love, tech comedy | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
