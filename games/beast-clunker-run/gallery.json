@@ -1,0 +1,21 @@
+{
+  "name": "Beast Clunker Run",
+  "hook": "Drive your 150k-mile giveaway prize before the head gasket blows",
+  "tagline": "Nurse a rattled giveaway hatchback down the freeway while promotional wraps peel off in the wind. Cash out to dump the rattle-trap at a church charity lot for an immediate tax write-off. Crash and the rusty transmission drops straight through the chassis with an explosive oily backfire.",
+  "tags": [
+    "Giveaway",
+    "Beast",
+    "Lemon Car"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#BeastClunkerRun",
+    "#MrBeast",
+    "#SubaruLemon"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
