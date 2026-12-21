@@ -1,0 +1,21 @@
+{
+  "name": "Prologue Slacker",
+  "hook": "Dodge main campaign missions while wasting hundreds of hours in Vice City",
+  "tagline": "Wander Vice City beachfronts ignoring quest markers as yellow objective icons aggressively hunt down your screen. Cash out to chill safely at an open-world strip mall taco stand. Crash and get forcibly pulled into an unskippable 45-minute story cutscene.",
+  "tags": [
+    "Gaming",
+    "GTA6",
+    "Procrastination"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#PrologueSlacker",
+    "#GTA6",
+    "#GamingHumor"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
