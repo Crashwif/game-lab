@@ -1,0 +1,21 @@
+{
+  "name": "Hotdog Shield",
+  "hook": "Stack warehouse discounts to infinity while defending the sacred $1.50 combo",
+  "tagline": "Dodge bulk pallets of discounted ribeyes and toilet paper rolls as your grocery cart accelerates down aisle four. Cash out early to wheel your giant haul straight past the receipt checker. Crash and the legendary food court hot dog gets repriced to inflation hell, causing a riot of angry grandmas.",
+  "tags": [
+    "Costco",
+    "BulkHaul",
+    "InflationProof"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#HotdogShield",
+    "#Costco",
+    "#HotDogCombo"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
