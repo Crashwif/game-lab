@@ -1,0 +1,21 @@
+{
+  "name": "AirTag Armada",
+  "hook": "Slap cheap Bluetooth trackers onto billion-dollar battleships for content",
+  "tagline": "Sneak tiny plastic trackers onto royal navy stealth vessels while dodging radar sweeps and teapot-wielding guards. Cash out to fence the tracking ping to offshore buyers for millions in creator ad-revenue. Crash and the battery chirps out loud, sending high-ranking admirals tackling you into the harbor.",
+  "tags": [
+    "YouTubers",
+    "Military",
+    "Stealth"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#AirTagArmada",
+    "#WarshipPrank",
+    "#RoyalNavyFail"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

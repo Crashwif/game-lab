@@ -297,6 +297,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Chess Bot Bluff](games/chess-bot-bluff) | Play grandmaster moves with AI before the fair-play banhammer drops — streaming, chess, ai cheating | Playable |
 | [Leather Vengeance](games/leather-vengeance) | Stack free open-source bots before the datacenter melts into magma — ai warfare, datacenter, hardware | Playable |
 | [Laptop Epic](games/laptop-epic) | Render an absurd AI dragon movie on a melted laptop before it overheats — ai movies, viral creator, overclock | Playable |
+| [AirTag Armada](games/airtag-armada) | Slap cheap Bluetooth trackers onto billion-dollar battleships for content — youtubers, military, stealth | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
