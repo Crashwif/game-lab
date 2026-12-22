@@ -296,6 +296,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Prologue Slacker](games/prologue-slacker) | Dodge main campaign missions while wasting hundreds of hours in Vice City — gaming, gta6, procrastination | Playable |
 | [Chess Bot Bluff](games/chess-bot-bluff) | Play grandmaster moves with AI before the fair-play banhammer drops — streaming, chess, ai cheating | Playable |
 | [Leather Vengeance](games/leather-vengeance) | Stack free open-source bots before the datacenter melts into magma — ai warfare, datacenter, hardware | Playable |
+| [Laptop Epic](games/laptop-epic) | Render an absurd AI dragon movie on a melted laptop before it overheats — ai movies, viral creator, overclock | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio

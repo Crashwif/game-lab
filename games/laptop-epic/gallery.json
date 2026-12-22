@@ -1,0 +1,21 @@
+{
+  "name": "Laptop Epic",
+  "hook": "Render an absurd AI dragon movie on a melted laptop before it overheats",
+  "tagline": "Watch a cheap laptop fan scream as an AI-generated CGI dragon movie renders absurd viral clips. Cash out to publish the hit and pocket the streaming ad rev before the battery pops. Crash and the laptop explodes into flying plastic keys and blue-screen embers.",
+  "tags": [
+    "AI Movies",
+    "Viral Creator",
+    "Overclock"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#LaptopEpic",
+    "#AIMovie",
+    "#LaptopHustle"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
