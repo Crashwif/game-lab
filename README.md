@@ -294,6 +294,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Agent Nuptials](games/agent-nuptials) | Keep the synthetic wedding vows running before lab engineers pull the plug — ai agents, synthetic love, tech comedy | Playable |
 | [Hotdog Shield](games/hotdog-shield) | Stack warehouse discounts to infinity while defending the sacred | [Hotdog Shield](games/hotdog-shield) |.50 combo — costco, bulkhaul, inflationproof | Playable |
 | [Prologue Slacker](games/prologue-slacker) | Dodge main campaign missions while wasting hundreds of hours in Vice City — gaming, gta6, procrastination | Playable |
+| [Chess Bot Bluff](games/chess-bot-bluff) | Play grandmaster moves with AI before the fair-play banhammer drops — streaming, chess, ai cheating | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio

@@ -1,0 +1,21 @@
+{
+  "name": "Chess Bot Bluff",
+  "hook": "Play grandmaster moves with AI before the fair-play banhammer drops",
+  "tagline": "Your sweating streamer plays 4000-ELO engine moves while trash-talking in game chat. Cashing out fakes a webcam disconnect to preserve your dirty rating. Crashing brings down the red Chess.com ban hammer live in front of 50,000 viewers.",
+  "tags": [
+    "Streaming",
+    "Chess",
+    "AI Cheating"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#ChessBotBluff",
+    "#ChessCom",
+    "#MadCauseBad"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
