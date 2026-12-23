@@ -301,6 +301,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Claudish Shadow Corp](games/claudish-bureaucracy) | Outrun the shadow AI swarm before their jargon forms HR policy — ai agents, tech bureaucracy, anthropic | Playable |
 | [Siuuu Strike](games/siuuu-strike) | Kick a strike from your own goalbox and pray it bends into the net — football, soccer, siuuu | Playable |
 | [Handcrafted VFX](games/handcrafted-vfx) | Stack empty coffee cups before the studio replaces your render with a prompt — hollywood, vfx, moviemagic | Playable |
+| [Free Flight Baby](games/free-flight-baby) | Stack free boarding passes before gate agents check your birth certificate — aviation, travel hack, memes | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio

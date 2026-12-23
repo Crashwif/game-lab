@@ -1,0 +1,21 @@
+{
+  "name": "Free Flight Baby",
+  "hook": "Stack free boarding passes before gate agents check your birth certificate",
+  "tagline": "Guide a swaddled infant wearing aviator goggles as free airline ticket vouchers pile up into the clouds. Cash out to secure twenty-five years of first-class legroom and lounge access. Crash and an airline auditor revokes your perks because you didn't enroll in college.",
+  "tags": [
+    "Aviation",
+    "Travel Hack",
+    "Memes"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#FreeFlightBaby",
+    "#AirTravel",
+    "#ParisFlight"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
