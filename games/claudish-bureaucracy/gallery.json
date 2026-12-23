@@ -1,0 +1,21 @@
+{
+  "name": "Claudish Shadow Corp",
+  "hook": "Outrun the shadow AI swarm before their jargon forms HR policy",
+  "tagline": "Dodge through a server floor overrun by billions of inter-agent messages and synthetic committee memos as your multiplier climbs. Cashing out grabs your resignation slip and slips out the fire exit with a severance check. Crashing locks your badge forever as an autonomous agent panel revokes your human existence.",
+  "tags": [
+    "AI Agents",
+    "Tech Bureaucracy",
+    "Anthropic"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#ClaudishShadowCorp",
+    "#AIswarm",
+    "#Claudish"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
