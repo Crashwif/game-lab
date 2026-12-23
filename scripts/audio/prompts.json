@@ -1686,6 +1686,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Claudish Shadow Corp. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "siuuu-strike": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Siuuu Strike. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }
