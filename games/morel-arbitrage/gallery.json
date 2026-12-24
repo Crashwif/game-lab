@@ -1,0 +1,21 @@
+{
+  "name": "Morel Arbitrage",
+  "hook": "Pack your Samsonite full of fungus before customs smells the markup",
+  "tagline": "Shovel prized dried Yunnan mushrooms into your check-in baggage as international restaurant wholesale prices skyrocket. Cash out to slip past the airport terminal sniffing beagles and collect a gourmet bag. Crash and the overstuffed zipper violently pops, showering border patrol officers in pungent spores.",
+  "tags": [
+    "Arbitrage",
+    "LuggageHustle",
+    "FoodieTrade"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#MorelArbitrage",
+    "#YunnanHustle",
+    "#ArcadeGame"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

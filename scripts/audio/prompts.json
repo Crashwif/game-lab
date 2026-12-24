@@ -1701,6 +1701,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Free Flight Baby. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "morel-arbitrage": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Morel Arbitrage. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }
