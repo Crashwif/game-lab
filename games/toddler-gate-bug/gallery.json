@@ -1,0 +1,21 @@
+{
+  "name": "Toddler Gate Bug",
+  "hook": "Airport kiosks insist 103-year-olds need mandatory booster seats",
+  "tagline": "Help a dapper centenarian navigate legacy airport kiosks that keep truncating 1923 into 2023. Cash out before airport gate agents force-feed him applesauce pouches in the unaccompanied minor nursery. Crashing deploys airport security with bibs and an oversized novelty stroller.",
+  "tags": [
+    "Y2KBug",
+    "TravelGlitch",
+    "AirportChaos"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#ToddlerGateBug",
+    "#DateOverflow",
+    "#AirportFail"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
