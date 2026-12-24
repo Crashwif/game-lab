@@ -1,0 +1,21 @@
+{
+  "name": "Vice Lane Cutter",
+  "hook": "Survive the wildest NPC traffic cutoffs across sunset neon highway bridges",
+  "tagline": "Your custom muscle car threads through multi-lane gridlock as erratic city sedans veer across six lanes without turn signals. Cash out to exit cleanly onto an empty coastal ramp. Crash and a beat-up minivan executes a ninety-degree turn into your bumper.",
+  "tags": [
+    "Gaming",
+    "GTA6",
+    "RoadRage"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#ViceLaneCutter",
+    "#GTA6Traffic",
+    "#ViceCityDrive"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

@@ -305,6 +305,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Morel Arbitrage](games/morel-arbitrage) | Pack your Samsonite full of fungus before customs smells the markup — arbitrage, luggagehustle, foodietrade | Playable |
 | [Banner Blitz](games/kpop-banner-run) | Sprint backstage past unhinged fan slogans before security tackles the squad — kpop, fandom, concert | Playable |
 | [Toddler Gate Bug](games/toddler-gate-bug) | Airport kiosks insist 103-year-olds need mandatory booster seats — y2kbug, travelglitch, airportchaos | Playable |
+| [Vice Lane Cutter](games/vice-lane-cutter) | Survive the wildest NPC traffic cutoffs across sunset neon highway bridges — gaming, gta6, roadrage | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
