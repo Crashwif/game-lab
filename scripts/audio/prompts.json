@@ -1736,6 +1736,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Model 9 Escape. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "poetry-pivot": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Poetry Pivot. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }

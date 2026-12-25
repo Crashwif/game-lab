@@ -1,0 +1,21 @@
+{
+  "name": "Poetry Pivot",
+  "hook": "Ditch the stolen supercars and compose eight-verse Tang stanzas before cutoff",
+  "tagline": "A neon-soaked vice streamer dumps their controllers to furiously grind classical ink-brush calligraphy. Cashing out slams a jade stamp of imperial passing onto your verse, while crashing spills ink everywhere as ancestral scholars fail your imperial exam.",
+  "tags": [
+    "Gaming Satire",
+    "Classical Poetry",
+    "Vice Culture"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#PoetryPivot",
+    "#GTAVI",
+    "#TangDynasty"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
