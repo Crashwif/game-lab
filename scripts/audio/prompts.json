@@ -1721,6 +1721,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Vice Lane Cutter. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "steam-review-bomb": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Steam Review Bomb. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }

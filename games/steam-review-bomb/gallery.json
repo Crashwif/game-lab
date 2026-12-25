@@ -1,0 +1,21 @@
+{
+  "name": "Steam Review Bomb",
+  "hook": "Ship your prompt-generated shovelware before the refund horde arrives",
+  "tagline": "A sweaty solo indie dev frantically uploads copy-pasted AI assets to the store page as sales tick upward. Cash out to pocket the launch day revenue and disable forum comments. Crash and an avalanche of red thumbs-down icons triggers a catastrophic refund purge.",
+  "tags": [
+    "IndieDev",
+    "Steam",
+    "Gaming"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#SteamReviewBomb",
+    "#SteamGames",
+    "#IndieDevFail"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
