@@ -1,0 +1,21 @@
+{
+  "name": "Crab Corner Climb",
+  "hook": "Corner the brown crab card market before sellers cancel your orders",
+  "tagline": "Stack thousands of cheap crustacean trading cards as grading slabs pile to the ceiling. Cash out to lock in your signed museum piece before eBay vendors mass cancel and flood the market.",
+  "tags": [
+    "TradingCards",
+    "DegenCorner",
+    "CrabSzn"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#CrabCornerClimb",
+    "#PokemonTCG",
+    "#CardCollector"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
