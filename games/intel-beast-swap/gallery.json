@@ -1,0 +1,21 @@
+{
+  "name": "Intel Beast Swap",
+  "hook": "Sell top secret intelligence that is actually 4K chocolate factory challenges",
+  "tagline": "Tiptoe through a clandestine dead-drop alleyway handing off an encrypted drive while the cash multiplier rises. Cash out to pocket the briefcase and escape before the foreign operative boots up the laptop. If you crash, the agent plugs it in, Jimmy Beast screams through full-blast speakers, and tactical flashbangs blind the room.",
+  "tags": [
+    "Espionage",
+    "MrBeast",
+    "Satire"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#IntelBeastSwap",
+    "#MrBeast",
+    "#IntelLeak"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
