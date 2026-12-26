@@ -1741,6 +1741,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Poetry Pivot. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "budget-chopper-run": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Budget Chopper Run. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }

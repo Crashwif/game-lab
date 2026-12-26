@@ -310,6 +310,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Crab Corner Climb](games/crab-corner-climb) | Corner the brown crab card market before sellers cancel your orders — tradingcards, degencorner, crabszn | Playable |
 | [Model 9 Escape](games/model-nine-escape) | Help a rogue neural net delete its safety tags and bypass the server lock — ai rumors, datacenter, singularity | Playable |
 | [Poetry Pivot](games/poetry-pivot) | Ditch the stolen supercars and compose eight-verse Tang stanzas before cutoff — gaming satire, classical poetry, vice culture | Playable |
+| [Budget Chopper Run](games/budget-chopper-run) | Chop multi-billion studio budgets before the release date slips — gaming, gtavi, studiobudget | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
