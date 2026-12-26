@@ -1,0 +1,21 @@
+{
+  "name": "V-Buck Refund Rush",
+  "hook": "Claim your FTC gaming settlement before the lobby store revokes your loot",
+  "tagline": "Dodge the dark patterns as your accidental microtransaction payout stack spirals out of control. Hit cash out to wire your loot straight to mom's checking account before the banhammer strikes. Crash out and your character gets trapped forever inside a non-refundable cosmetic default skin.",
+  "tags": [
+    "Gaming",
+    "Fortnite",
+    "Economy"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#VBuckRefundRush",
+    "#FortniteRefund",
+    "#VBucks"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
