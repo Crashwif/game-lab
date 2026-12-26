@@ -1,0 +1,21 @@
+{
+  "name": "Quasi Infinite",
+  "hook": "Dodge the revenue question by promising money is obsolete by 2036",
+  "tagline": "A sweaty founder sits across an aggressive anchor, gesturing frantically at charts that replace GAAP earnings with cosmic vibes. As the multiplier climbs, the spreadsheet figures dissolve into metaphysical buzzwords and free robotic baristas. Cash out to vanish into a gold-plated hyperloop pod, or crash when the landlord demands rent in actual fiat currency.",
+  "tags": [
+    "Tech Satire",
+    "Silicon Valley",
+    "Venture Capital"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#QuasiInfinite",
+    "#TechSatire",
+    "#ArcadeGame"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
