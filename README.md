@@ -314,6 +314,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Quasi Infinite](games/quasi-infinite) | Dodge the revenue question by promising money is obsolete by 2036 — tech satire, silicon valley, venture capital | Playable |
 | [Intel Beast Swap](games/intel-beast-swap) | Sell top secret intelligence that is actually 4K chocolate factory challenges — espionage, mrbeast, satire | Playable |
 | [V-Buck Refund Rush](games/vbuck-refund-rush) | Claim your FTC gaming settlement before the lobby store revokes your loot — gaming, fortnite, economy | Playable |
+| [Pregnancy Test FPS](games/pregnancy-test-fps) | Overclock a digital pregnancy test to run Vice City at full tilt — gaming, hardware hack, meme tech | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio

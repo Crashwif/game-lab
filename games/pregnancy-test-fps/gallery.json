@@ -1,0 +1,21 @@
+{
+  "name": "Pregnancy Test FPS",
+  "hook": "Overclock a digital pregnancy test to run Vice City at full tilt",
+  "tagline": "Solder copper wire onto a tiny monochrome screen as the frame rate and multiplier spike in tandem. Bank out with crisp 60 FPS gameplay on a plastic stick before the miniature battery spews battery acid. Crashing shows two red positive lines and a sizzling smoking circuit meltdown.",
+  "tags": [
+    "Gaming",
+    "Hardware Hack",
+    "Meme Tech"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#PregnancyTestFPS",
+    "#GTA6",
+    "#HardwareMod"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

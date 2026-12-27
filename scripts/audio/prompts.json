@@ -1761,6 +1761,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for V-Buck Refund Rush. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "pregnancy-test-fps": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Pregnancy Test FPS. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }
