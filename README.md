@@ -316,6 +316,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [V-Buck Refund Rush](games/vbuck-refund-rush) | Claim your FTC gaming settlement before the lobby store revokes your loot — gaming, fortnite, economy | Playable |
 | [Pregnancy Test FPS](games/pregnancy-test-fps) | Overclock a digital pregnancy test to run Vice City at full tilt — gaming, hardware hack, meme tech | Playable |
 | [Heater Protocol](games/heater-protocol) | Skip team FanFest because the blackjack table is on fire — blackjack, casino, sports | Playable |
+| [Pocket Mod Brawl](games/pocket-mod-brawl) | Can a fedora-wearing moderator tame the ultimate generated creature — ai glitch, anime battle, discord mod | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
