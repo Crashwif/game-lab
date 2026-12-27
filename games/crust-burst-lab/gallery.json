@@ -1,0 +1,21 @@
+{
+  "name": "Crust Burst Lab",
+  "hook": "Microwave the bite-sized pizza pocket before the lava core detonates",
+  "tagline": "Watch a tiny breaded pouch swell into an incandescent molten geyser inside an overclocked microwave. Lock in your profits to snatch the snack out on a paper towel at golden perfection. Hold too long and boiling marinara cheese magma blasts through the door glass.",
+  "tags": [
+    "FoodSatire",
+    "MicrowavePanic",
+    "SnackTime"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#CrustBurstLab",
+    "#Totinos",
+    "#PizzaRolls"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
