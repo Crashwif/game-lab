@@ -1766,6 +1766,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Pregnancy Test FPS. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "heater-protocol": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Heater Protocol. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }

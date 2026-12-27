@@ -1,0 +1,21 @@
+{
+  "name": "Heater Protocol",
+  "hook": "Skip team FanFest because the blackjack table is on fire",
+  "tagline": "Stack high-roller chips as the dealer dishes out unbelievable hands while team reps blow up your flip phone. Cash out to scoop armfuls of plaques and tip the floor into legendary folklore. Crash when security taps your shoulder right as the manager storms the pit.",
+  "tags": [
+    "Blackjack",
+    "Casino",
+    "Sports"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#HeaterProtocol",
+    "#HeaterRun",
+    "#CasinoHeist"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
