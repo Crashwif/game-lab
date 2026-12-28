@@ -1,0 +1,21 @@
+{
+  "name": "Seatbelt Unbuckle",
+  "hook": "Unclick cornerback straps and strut toward the endzone before the ref flags you",
+  "tagline": "Dodge frantic defensive backs clamping seatbelt harnesses around your waist as the yardage multiplies. Cashing out triggers a cinematic swagger celebration into the end zone. Crashing sends yellow laundry flying as three refs eject you for excessive taunting.",
+  "tags": [
+    "Football",
+    "SportsSatire",
+    "Celebration"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#SeatbeltUnbuckle",
+    "#NFL",
+    "#ChiefsKingdom"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
