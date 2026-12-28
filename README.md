@@ -321,6 +321,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Seatbelt Unbuckle](games/seatbelt-unbuckle) | Unclick cornerback straps and strut toward the endzone before the ref flags you — football, sportssatire, celebration | Playable |
 | [Notary Gym Dodge](games/notary-gym-dodge) | Dodge subscription retention traps and cancel your gym pass in person — fitness, substitutions, bureaucracy | Playable |
 | [Bagging Area Panic](games/bagging-scale-scam) | Stack your groceries on the bagging tray without triggering the red light — retail, supermarket, everydaylife | Playable |
+| [Walking Pad Dash](games/walking-pad-dash) | Deliver Q3 slide deck while your standing desk treadmill sprints out of control — wfh, fitnessfail, zoommeeting | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio

@@ -1,0 +1,21 @@
+{
+  "name": "Walking Pad Dash",
+  "hook": "Deliver Q3 slide deck while your standing desk treadmill sprints out of control",
+  "tagline": "A buttoned-up remote worker in a blazer and pajama bottoms tries to speak calmly on camera as the walking pad belt accelerates beneath them. Cashing out clips the safety cord just in time, allowing a smooth landing onto a swivel chair. Crashing shoots the worker straight backward into a drywall partition like an airborne cannonball.",
+  "tags": [
+    "WFH",
+    "FitnessFail",
+    "ZoomMeeting"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#WalkingPadDash",
+    "#WalkingPad",
+    "#RemoteWork"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
