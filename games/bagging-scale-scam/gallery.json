@@ -1,0 +1,21 @@
+{
+  "name": "Bagging Area Panic",
+  "hook": "Stack your groceries on the bagging tray without triggering the red light",
+  "tagline": "Stack groceries on a touchy self-checkout scale as the automated robotic voice grows increasingly suspicious. Cash out to sprint through the automatic sliding doors receipt in hand before staff approaches. Crashing flashes the dreaded red emergency strobe as the kiosk blares unexpected item alarms across the entire supermarket.",
+  "tags": [
+    "Retail",
+    "Supermarket",
+    "EverydayLife"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#BaggingAreaPanic",
+    "#SelfCheckout",
+    "#RetailLife"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
