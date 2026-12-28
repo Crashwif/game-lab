@@ -1,0 +1,21 @@
+{
+  "name": "Notary Gym Dodge",
+  "hook": "Dodge subscription retention traps and cancel your gym pass in person",
+  "tagline": "Battle bureaucratic fine print at the fitness club counter with stamped certified affidavits in hand. Cashing out snatches the signed termination receipt and sprints out the revolving door into subscription freedom. Crashing auto-renews your membership for thirty-six months while gifting you an ugly neon corporate shaker bottle.",
+  "tags": [
+    "Fitness",
+    "Substitutions",
+    "Bureaucracy"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#NotaryGymDodge",
+    "#GymLife",
+    "#SubscriptionTraps"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

@@ -319,6 +319,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Pocket Mod Brawl](games/pocket-mod-brawl) | Can a fedora-wearing moderator tame the ultimate generated creature — ai glitch, anime battle, discord mod | Playable |
 | [Crust Burst Lab](games/crust-burst-lab) | Microwave the bite-sized pizza pocket before the lava core detonates — foodsatire, microwavepanic, snacktime | Playable |
 | [Seatbelt Unbuckle](games/seatbelt-unbuckle) | Unclick cornerback straps and strut toward the endzone before the ref flags you — football, sportssatire, celebration | Playable |
+| [Notary Gym Dodge](games/notary-gym-dodge) | Dodge subscription retention traps and cancel your gym pass in person — fitness, substitutions, bureaucracy | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
