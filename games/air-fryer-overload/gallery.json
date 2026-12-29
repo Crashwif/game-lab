@@ -1,0 +1,21 @@
+{
+  "name": "Air Fryer Overload",
+  "hook": "Cram the basket with frozen chaos and crank the timer past manufacturer limits",
+  "tagline": "Watch the countertop air fryer rattle, glow neon orange, and smoke as cheese sticks and foil packages swell against the glass. Cashing out dings the golden chime and serves perfectly blistered mozzarella bites. Crashing blows the drawer straight through the drywall in an apocalyptic blizzard of molten tenders.",
+  "tags": [
+    "Cooking",
+    "College",
+    "Chaos"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#AirFryerOverload",
+    "#AirFryerHacks",
+    "#CollegeCooking"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
