@@ -324,6 +324,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Walking Pad Dash](games/walking-pad-dash) | Deliver Q3 slide deck while your standing desk treadmill sprints out of control — wfh, fitnessfail, zoommeeting | Playable |
 | [Force Push Frenzy](games/force-push-frenzy) | Bypass code review and git push force straight into production on Friday — devops, tech satire, workplace | Playable |
 | [Air Fryer Overload](games/air-fryer-overload) | Cram the basket with frozen chaos and crank the timer past manufacturer limits — cooking, college, chaos | Playable |
+| [Ghost Kitchen Dash](games/ghost-kitchen-dash) | Juggle 19 virtual delivery brands before the health inspector arrives — gig economy, food delivery, hustle culture | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
