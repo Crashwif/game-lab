@@ -1,0 +1,21 @@
+{
+  "name": "Force Push Frenzy",
+  "hook": "Bypass code review and git push force straight into production on Friday",
+  "tagline": "A sleep-deprived coder hammers the terminal as CI/CD warning sirens blare and deployment progress bars turn nuclear yellow. Cashing out triggers a successful zero-downtime deploy message with instant Slack kudos. Crashing trips an immediate merge conflict panic that turns the terminal screen red and blows up the primary database.",
+  "tags": [
+    "DevOps",
+    "Tech Satire",
+    "Workplace"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#ForcePushFrenzy",
+    "#GitPushForce",
+    "#FridayDeploy"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
