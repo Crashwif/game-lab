@@ -1,0 +1,21 @@
+{
+  "name": "Zoom Cat Filter",
+  "hook": "Swear you are not a cat while the filter tracks your every blink",
+  "tagline": "A sweaty attorney desperately insists to the judge that he is a human while photorealistic digital whiskers twitch across his face. Cashing out clicks the disable toggle just in time to deliver a stern rebuttal. Crashing drops the mic as the filter glitch triggers full feline meows with judge contempt citations.",
+  "tags": [
+    "Workplace",
+    "Meme",
+    "Courtroom"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#ZoomCatFilter",
+    "#ZoomFails",
+    "#ImNotACat"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
