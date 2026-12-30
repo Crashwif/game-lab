@@ -1,0 +1,21 @@
+{
+  "name": "Standing Desk Lift",
+  "hook": "Ride your motorized standing desk as it punches through the stratosphere",
+  "tagline": "Your ergonomic motorized desk starts raising and ignores every button press as it lifts you through ceiling acoustic tiles and office floors. Cash out to jump into a plush beanbag safely. Crash and you punch straight out the roof into low orbit while holding a lukewarm iced latte.",
+  "tags": [
+    "Ergonomics",
+    "TechFail",
+    "OfficeLife"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#StandingDeskLift",
+    "#StandingDesk",
+    "#WorkplaceFail"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

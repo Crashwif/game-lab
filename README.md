@@ -327,6 +327,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Ghost Kitchen Dash](games/ghost-kitchen-dash) | Juggle 19 virtual delivery brands before the health inspector arrives — gig economy, food delivery, hustle culture | Playable |
 | [Zoom Cat Filter](games/zoom-cat-filter) | Swear you are not a cat while the filter tracks your every blink — workplace, meme, courtroom | Playable |
 | [Microwave Timer Dash](games/microwave-timer-dash) | Stop the office microwave at one second or wake the entire boardroom — office drama, breakroom, stealth | Playable |
+| [Standing Desk Lift](games/standing-desk-lift) | Ride your motorized standing desk as it punches through the stratosphere — ergonomics, techfail, officelife | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
