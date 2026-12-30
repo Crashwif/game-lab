@@ -1,0 +1,21 @@
+{
+  "name": "Quad Laptop Juggle",
+  "hook": "Juggle four remote jobs before your hot mic reveals you to HR",
+  "tagline": "Stack four open MacBooks on your desk as overlapping all-hands meetings fire questions your way. Cashing out fakes a Wi-Fi drop to pocket all paychecks unscathed. Crashing un-mutes every microphone simultaneously as your boss hears three other standup calls.",
+  "tags": [
+    "Overemployed",
+    "Remote Work",
+    "Workplace Comedy"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#QuadLaptopJuggle",
+    "#Overemployed",
+    "#RemoteLife"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

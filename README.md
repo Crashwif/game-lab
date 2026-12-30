@@ -329,6 +329,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Microwave Timer Dash](games/microwave-timer-dash) | Stop the office microwave at one second or wake the entire boardroom — office drama, breakroom, stealth | Playable |
 | [Standing Desk Lift](games/standing-desk-lift) | Ride your motorized standing desk as it punches through the stratosphere — ergonomics, techfail, officelife | Playable |
 | [Kernel Pop Panic](games/kernel-pop-panic) | Count two seconds between pops before the breakroom microwave turns into charcoal — snackpanic, breakroom, popcorn | Playable |
+| [Quad Laptop Juggle](games/quad-laptop-juggle) | Juggle four remote jobs before your hot mic reveals you to HR — overemployed, remote work, workplace comedy | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
