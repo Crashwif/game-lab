@@ -1,0 +1,21 @@
+{
+  "name": "Microwave Timer Dash",
+  "hook": "Stop the office microwave at one second or wake the entire boardroom",
+  "tagline": "A stealthy employee tiptoes toward the humming breakroom microwave as the timer counts down toward zero. Cash out to snatch your lukewarm burrito and slip away unheard. Crash and the piercing high-pitch beep rings through the open floor plan during an executive sync.",
+  "tags": [
+    "Office Drama",
+    "Breakroom",
+    "Stealth"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#MicrowaveTimerDash",
+    "#OfficeStruggle",
+    "#MicrowaveBeep"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
