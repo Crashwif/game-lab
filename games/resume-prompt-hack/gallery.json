@@ -1,0 +1,21 @@
+{
+  "name": "Resume Prompt Hack",
+  "hook": "Stuffing invisible white text in your CV to hypnotize the corporate hiring AI",
+  "tagline": "Watch a PDF resume glow with hidden micro-font instructions as the automated ATS screener scans line by line. Cashing out submits the corrupted application right as the bot awards a director-level offer letter. If it crashes, the scanner detects prompt injection, blares an alert, and blacklists your LinkedIn.",
+  "tags": [
+    "AI Career",
+    "Job Market",
+    "Prompt Hack"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#ResumePromptHack",
+    "#PromptInjection",
+    "#TechJobs"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
