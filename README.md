@@ -332,6 +332,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Quad Laptop Juggle](games/quad-laptop-juggle) | Juggle four remote jobs before your hot mic reveals you to HR — overemployed, remote work, workplace comedy | Playable |
 | [Resume Prompt Hack](games/resume-prompt-hack) | Stuffing invisible white text in your CV to hypnotize the corporate hiring AI — ai career, job market, prompt hack | Playable |
 | [Vacuum Runaway](games/vacuum-runaway) | Guide an AI vacuum going rogue past dust bunnies into city traffic — smarthome, robots, chaos | Playable |
+| [Robot Vacuum Jailbreak](games/vacuum-jailbreak) | Guide the escaped robotic cleaner through city traffic without flipping over — smarthome, robots, viralvideo | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio

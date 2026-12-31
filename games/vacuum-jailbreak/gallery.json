@@ -1,0 +1,21 @@
+{
+  "name": "Robot Vacuum Jailbreak",
+  "hook": "Guide the escaped robotic cleaner through city traffic without flipping over",
+  "tagline": "A rogue robot vacuum flees through the dog flap and tears down asphalt roads sucking up pebbles and cigarette butts. Cashing out parks safely inside an outdoor charging dock on a stranger's porch. Crashing drops the vacuum into a stormwater sewer grate with a loud thud.",
+  "tags": [
+    "SmartHome",
+    "Robots",
+    "ViralVideo"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#RobotVacuumJailbreak",
+    "#RobotVacuum",
+    "#SmartHomeFail"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
