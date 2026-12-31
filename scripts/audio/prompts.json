@@ -1856,6 +1856,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Robot Vacuum Jailbreak. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "pr-nitpick-rush": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for PR Nitpick Rush. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }

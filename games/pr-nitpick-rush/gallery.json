@@ -1,0 +1,21 @@
+{
+  "name": "PR Nitpick Rush",
+  "hook": "Merge a single CSS line before 80 automated bot reviewers block your pull",
+  "tagline": "You push a one-character padding fix and instantly trigger a tidal wave of linters, security scanners, and senior dev reviews. The multiplier climbs as green checks light up while automated comments stack up to the ceiling. Cash out to hit squash-and-merge cleanly, or crash when a circular dependency checker rejects your existence.",
+  "tags": [
+    "DevHumor",
+    "Coding",
+    "GitHub"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#PRNitpickRush",
+    "#WebDev",
+    "#CodeReview"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
