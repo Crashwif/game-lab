@@ -1,0 +1,21 @@
+{
+  "name": "TSA Bin Speedrun",
+  "hook": "Shovel your belongings into gray bins before the line sighs you into oblivion",
+  "tagline": "Deploy shoes, heavy winter coat, two tablets, and travel toiletry bottles into plastic trays at lightning speed. Cash out to glide through the body scanner seamlessly and grab your rolling carry-on. Crash when an uninspected oversized bottle of hot sauce brings the entire conveyor line to a dead halt.",
+  "tags": [
+    "TravelComedy",
+    "AirportProblems",
+    "RelatableHumor"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#TSABinSpeedrun",
+    "#AirportLife",
+    "#TSA"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
