@@ -1871,6 +1871,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for TSA Bin Speedrun. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "doomscroll-sprint": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Doomscroll Sprint. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }

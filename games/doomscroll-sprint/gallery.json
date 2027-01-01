@@ -1,0 +1,21 @@
+{
+  "name": "Doomscroll Sprint",
+  "hook": "One more short-form video before 4:00 AM hits your eyes",
+  "tagline": "A zombie-eyed smartphone addict swipes through increasingly absurd brainrot clips as fatigue mounts. Cashing out sets the device face down so you can catch two hours of sleep. Crashing drops the heavy titanium phone directly onto the bridge of your nose.",
+  "tags": [
+    "Doomscroll",
+    "Brainrot",
+    "Insomnia"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#DoomscrollSprint",
+    "#Doomscrolling",
+    "#NightShift"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
