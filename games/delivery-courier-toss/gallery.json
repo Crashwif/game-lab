@@ -1,0 +1,21 @@
+{
+  "name": "Delivery Courier Toss",
+  "hook": "Waddle up the front porch with a wobbly skyscraper of cardboard packages",
+  "tagline": "A courier balances a leaning tower of smile-stamped boxes with his chin while navigating sprinkler hazards and slippery flagstones. Cashing out slides the stack onto the welcome mat and snaps the proof-of-delivery photo in one fluid sweep. Crashing triggers a sudden gust of wind that sends fragile parcels tumbling across the rosebushes.",
+  "tags": [
+    "Delivery",
+    "PorchPirate",
+    "CardboardTower"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#DeliveryCourierToss",
+    "#DeliveryDriver",
+    "#PorchCam"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

@@ -334,6 +334,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [Vacuum Runaway](games/vacuum-runaway) | Guide an AI vacuum going rogue past dust bunnies into city traffic — smarthome, robots, chaos | Playable |
 | [Robot Vacuum Jailbreak](games/vacuum-jailbreak) | Guide the escaped robotic cleaner through city traffic without flipping over — smarthome, robots, viralvideo | Playable |
 | [PR Nitpick Rush](games/pr-nitpick-rush) | Merge a single CSS line before 80 automated bot reviewers block your pull — devhumor, coding, github | Playable |
+| [Delivery Courier Toss](games/delivery-courier-toss) | Waddle up the front porch with a wobbly skyscraper of cardboard packages — delivery, porchpirate, cardboardtower | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
