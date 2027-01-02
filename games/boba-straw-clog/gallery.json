@@ -1,0 +1,21 @@
+{
+  "name": "Boba Straw Clog",
+  "hook": "Apply maximum lung vacuum to clear the clogged jumbo tapioca pearl before the cup caves",
+  "tagline": "Watch an overambitious boba fan suck with astronomical pressure through a paper straw jammed by three mega pearls. Cash out to pop the pearl into your mouth with a satisfying slurp and continue walking peacefully. Crash and the straw collapses inward, causing the plastic cup to crush violently and splash brown sugar milk tea over everything.",
+  "tags": [
+    "FoodFail",
+    "StreetEats",
+    "SlapstickFun"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#BobaStrawClog",
+    "#BobaAddict",
+    "#TeaTimeFail"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}

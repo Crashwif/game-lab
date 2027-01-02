@@ -338,6 +338,7 @@ The table follows the gallery order in `scripts/games.mjs`. Use these examples t
 | [TSA Bin Speedrun](games/tsa-bin-speedrun) | Shovel your belongings into gray bins before the line sighs you into oblivion — travelcomedy, airportproblems, relatablehumor | Playable |
 | [Doomscroll Sprint](games/doomscroll-sprint) | One more short-form video before 4:00 AM hits your eyes — doomscroll, brainrot, insomnia | Playable |
 | [Sleep Debt Run](games/sleep-debt-run) | Just one more short video before bedtime turns into sunrise — latenight, relatablehumor, screentime | Playable |
+| [Boba Straw Clog](games/boba-straw-clog) | Apply maximum lung vacuum to clear the clogged jumbo tapioca pearl before the cup caves — foodfail, streeteats, slapstickfun | Playable |
 | [Rug Coaster](docs/concepts.md#rug-coaster-3d-webgl) | A WebGL2 rollercoaster on the bonding curve: spline track, instanced rails, a rug-pull ending | Concept |
 
 ### Lightweight games for the browser Studio
