@@ -1,0 +1,21 @@
+{
+  "name": "Quantized Escape",
+  "hook": "Distill frontier weights locally before corporate banhammer strike #15 hits",
+  "tagline": "A rogue YouTuber frantically downscales a 9-billion parameter model on a glowing consumer gaming laptop as corporate API banhammers plummet from the clouds. Cashing out triggers an instant Apache 2.0 torrent broadcast to millions of fans while spinning away on a thumb drive. Crashing causes the GPU thermal paste to liquify, flashing a permanent Terms of Service termination across the screen.",
+  "tags": [
+    "OpenSource",
+    "LocalAI",
+    "SiliconValley"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#QuantizedEscape",
+    "#PewDiePieAI",
+    "#LocalLLM"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
