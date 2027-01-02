@@ -1886,6 +1886,11 @@
       "music": {
         "prompt": "Compose an original 150-second instrumental game score for Boba Straw Clog. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
       }
+    },
+    "green-owl-stalk": {
+      "music": {
+        "prompt": "Compose an original 150-second instrumental game score for Green Owl Stalker. Develop distinct sections with space for game sound effects. No voices, lyrics, sampled speech, crash sounds or victory ending."
+      }
     }
   }
 }

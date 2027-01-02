@@ -1,0 +1,21 @@
+{
+  "name": "Green Owl Stalker",
+  "hook": "Finish your 5-minute Spanish lesson before the mascot breaches your house",
+  "tagline": "A procrastinating student dodges notifications as a menacing bright-green owl inches from mobile push banners to the front porch. Cashing out taps complete on a 30-second vocab drill, causing the owl to smile sweetly and leave a streak badge. Crashing shows the front door kicked open with the owl standing under a red spotlight holding passive-aggressive flashcards.",
+  "tags": [
+    "AppMeme",
+    "LanguageStreak",
+    "NotificationPanic"
+  ],
+  "hashtags": [
+    "#Crashwif",
+    "#GreenOwlStalker",
+    "#LanguageStreak",
+    "#MascotNightmare"
+  ],
+  "renderer": "Canvas 2D",
+  "licence": "open",
+  "poster": {
+    "seconds": 8
+  }
+}
